@@ -7,7 +7,7 @@
     "final-form": "4.19.1",
     "final-form-arrays": "3.0.2",
     "history": "4.10.1",
-    "immutable": "4.0.0-rc.12",
+    "immutable": "4.3.8",
     "jsonexport": "2.5.0",
     "query-string": "6.12.1",
     "ra-core": "3.5.3",
